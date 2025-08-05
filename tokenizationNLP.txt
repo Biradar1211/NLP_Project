@@ -1,0 +1,14 @@
+step1:
+tokenization: Breaking down text into smaller units 
+2 types:
+
+sentences and word tokenization
+
+the best thing for everytime is word tokenization
+
+step 2:
+stemming/lemmatization: Reducing words to their base form or root form 
+
+step 3:
+stopword Removal: Eliminating common words that often carry little semantic meaning.
+Punctuational Removal: Removing punctuation marks from the text.
